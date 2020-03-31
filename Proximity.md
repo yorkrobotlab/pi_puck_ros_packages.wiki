@@ -8,7 +8,7 @@ The indices of the short range IR sensors are show in the diagram below:
 
 ### Parameters
 
-* `~rate`, `float`: the publish rate in hertz.
+* `~rate`, `float`: the publish rate in hertz (default: `5`).
 * `tf_prefix`, `str`: the transform prefix for the sensor frames of reference.
 
 ### Published Topics
@@ -35,9 +35,9 @@ The indices of the long range IR sensors are show in the diagram below:
 
 ### Parameters
 
-* `~rate`, `float`: the publish rate in hertz.
+* `~rate`, `float`: the publish rate in hertz (default: `1`).
 * `~sensor`, `int`: the index of the sensor this node will read from, should be between 0-5 (inclusive).
-* `~mode`, `str`: The range mode for the sensor, should be one of "short", "medium", "long", refer to the VL53L1X datasheet for more info on the ranging mode characteristics.
+* `~mode`, `str`: The range mode for the sensor, should be one of "short", "medium", "long", refer to the VL53L1X datasheet for more info on the ranging mode characteristics (default: `short`).
 * `tf_prefix`, `str`: the transform prefix for the sensor frames of reference.
 
 ### Published Topics
