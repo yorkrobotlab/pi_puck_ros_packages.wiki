@@ -10,6 +10,7 @@
 * [Interoperability](./Interoperability)
 * [Motors](./Motors)
 * [Power](./Power)
+* [Proximity](./Proximity)
 
 **Examples**
 * [Power Meter](./Power-Meter-Example)
