@@ -26,4 +26,4 @@ If any of these assumptions are wrong then the internal configuration should be 
 
 ### Limitations
 
-While the primary battery is being charged, the current charge level cannot be determined so the charge percent will show as 100% even when it is not fully charged. The charge status should, however, still say when it is full.
+While the primary battery is being charged, the current charge level cannot be determined so the charge percent will show as 100% even when it is not fully charged. The charge status should, however, still correctly say when it is full.
