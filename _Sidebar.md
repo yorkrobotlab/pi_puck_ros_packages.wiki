@@ -6,5 +6,6 @@
 * [Time Synchronisation](./Time-Synchronisation)
 
 **Nodes**
+* [Display](./Display)
 * [Interoperability](./Interoperability)
 * [Motors](./Motors)
