@@ -27,6 +27,8 @@ Using chrony, with access to the internet, you should get accuracies on the Pi-p
 
 ### Forcing Synchronisation
 
-While chrony is great at synchronisation, it by default uses time stretching to synchronise. Time stretching is great if you're close to the correct time already, but not so good if you're already off (such as when a Raspberry Pi starts up). Again we should still only be out by 0.005 maximum, is this a problem? Yes, it is as it turns out. ROS's TF (transform) package is very sensitive to time differences. To fix this we can make chrony step the clock, e.g. skip time, to get us back in sync. This should not be done while ROS is running (or while anything important is running for that matter) but should bring synchronisation to within 0.000001 of a second (if that). Time stretching will then happily keep it very close to that value.
+While chrony is great at synchronisation, it by default uses time stretching to synchronise. Time stretching is great if you're close to the correct time already, but not so good if you're already off (such as when a Raspberry Pi starts up). Again we should still only be out by 0.005 maximum, is this a problem? Yes, it is as it turns out. ROS's TF (transform) package is very sensitive to time differences.
+
+To fix this we can make chrony step the clock, e.g. skip time, to get us back in sync. This should not be done while ROS is running (or while anything important is running for that matter) but should bring synchronisation to within 0.000001 of a second (if that). Time stretching will then happily keep it very close to that value.
 
 To force a time step use `chronyc -a makestep` (you'll need sudo for this).
