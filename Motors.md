@@ -20,6 +20,12 @@ The motor node provides topics for the left and right motors which allow setting
 * `motors/speed_left`, `Float32`: left motor speed between -1.0 and 1.0.
 * `motors/speed_right`, `Float32`: left motor speed between -1.0 and 1.0.
 
+### Dependencies
+
+#### Python
+
+* `SMBus`
+
 ## Base Controller
 
 Base controller for navigation stacks to convert `/cmd_vel` messages to motor speeds.
