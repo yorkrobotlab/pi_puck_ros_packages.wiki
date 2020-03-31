@@ -1,2 +1,2 @@
-* Nodes
-  * [Motors](./Motors)
+**Nodes**
+* [Motors](./Motors)
