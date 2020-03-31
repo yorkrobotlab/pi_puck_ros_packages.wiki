@@ -9,3 +9,4 @@
 * [Display](./Display)
 * [Interoperability](./Interoperability)
 * [Motors](./Motors)
+* [Power](./Power)
