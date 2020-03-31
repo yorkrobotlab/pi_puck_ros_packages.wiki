@@ -11,6 +11,7 @@
 * [Motors](./Motors)
 * [Power](./Power)
 * [Proximity](./Proximity)
+* [Spatial](./Spatial)
 
 **Examples**
 * [Power Meter](./Power-Meter-Example)
