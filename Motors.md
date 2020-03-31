@@ -22,6 +22,8 @@ The motor node provides topics for the left and right motors which allow setting
 
 ## Base Controller
 
+Base controller for navigation stacks to convert `/cmd_vel` messages to motor speeds.
+
 ### Parameters
 
 * `~rate`, `float`: the rate at which motor speeds are updated, only used if `~fixed_rate` is `true` (default: 10 Hz).
@@ -40,8 +42,6 @@ The motor node provides topics for the left and right motors which allow setting
 * `/cmd_vel`, `Twist`: commands with requested linear x and angular z. Should be remapped if using multiple Pi-pucks.
 
 ### Motor Control
-
-Base controller for navigation stacks to convert `/cmd_vel` messages to motor speeds.
 
 #### Simple
 
