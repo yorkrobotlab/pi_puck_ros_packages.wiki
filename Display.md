@@ -1,5 +1,7 @@
 ## OLED Server
 
+Node to control the SSD1306 driven OLED on (optionally) on the Pi-pucks.
+
 ### Parameters
 
 * `~persist`, `bool`: whether the screen content should be persistent (default: true).
