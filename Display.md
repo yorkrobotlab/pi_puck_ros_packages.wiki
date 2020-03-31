@@ -1,6 +1,6 @@
 ## OLED Server
 
-Node to control the SSD1306 driven OLED (optionally) on the Pi-pucks.
+Node to control the SSD1306 driven OLED (optionally) on the Pi-pucks e.g. an [Adafruit PiOLED 128x32](https://www.adafruit.com/product/3527).
 
 ### Parameters
 
