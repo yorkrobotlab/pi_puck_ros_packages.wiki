@@ -49,4 +49,8 @@ This node is responsible for publishing the transform from `odom` or `map` to `b
 
 ### Subscribed Topics
 
-* `navigation/spatial/imu/imu`, `Imu`: 
+* `navigation/spatial/imu/imu`, `Imu`: the IMU data for input if `~use_imu` is `true`.
+* `navigation/motors/real_steps_left`: the left step data for distance estimation.
+* `navigation/motors/real_steps_right`: the right step data for distance estimation.
+* `navigation/spatial/imu/magnetic`: the magnetic data for hybrid estimation.
+* `navigation/motors/odometry`: the motor odometry for fallback positioning.
