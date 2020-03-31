@@ -41,6 +41,8 @@ The motor node provides topics for the left and right motors which allow setting
 
 ### Motor Control
 
+Base controller for navigation stacks to convert `/cmd_vel` messages to motor speeds.
+
 #### Simple
 
 Simple control uses a direct correspondence from requested movement to motor speeds using wheel diameter and separation to estimate correct motor speeds.
