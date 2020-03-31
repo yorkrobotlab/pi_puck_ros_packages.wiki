@@ -1,4 +1,5 @@
 **General**
+* [Home](./Home)
 * [Troubleshooting](./Troubleshooting)
 
 **Considerations**
