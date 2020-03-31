@@ -4,4 +4,4 @@ This is almost always a time synchronisation issue. To verify that it is a time 
 
 ## The launch script keeps selecting the local node instead of the remote `roscore`.
 
-If the launcher script (or `roslaunch`) has been run on the Pi-puck when a remote `roscore` was not available, if so it may have left behind a local `roscore` instance which is being used instead. Make sure the local `roscore` is no longer running, or manually specify the remote `roscore`.
+If the launcher script (or `roslaunch`) has been run on the Pi-puck when a remote `roscore` was not available it may have left behind a local `roscore` instance which is being used instead. Make sure the local `roscore` is no longer running, or manually specify the remote `roscore`.
