@@ -1,0 +1,1 @@
+![A picture of RVIZ display a Pi-puck.](./wiki/images/rviz.jpg)
