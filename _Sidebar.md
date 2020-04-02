@@ -1,5 +1,6 @@
 **General**
 * [Home](./Home)
+* [RVIZ](./RVIZ)
 * [Troubleshooting](./Troubleshooting)
 
 **Considerations**
