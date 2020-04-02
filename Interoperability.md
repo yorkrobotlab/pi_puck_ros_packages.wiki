@@ -2,6 +2,8 @@
 
 This node is responsible for taking multiple range sensors and combining their data into a single laser scan with varying levels of interpolation.
 
+This node is important as it allows conversion from `Range` to `LaserScan` in a continuous way, which allows ranges to be used as input to packages which expect a single continuous `LaserScan` as input instead of disparate scans.
+
 ### Parameters
 
 * `~scan_start`, `float`: start angle of scan (default: `radians(-135)`).
