@@ -1,1 +1,1 @@
-![A picture of RVIZ display a Pi-puck.](./wiki/images/rviz.jpg)
+![A picture of RVIZ displaying a Pi-puck.](./wiki/images/rviz.png)
