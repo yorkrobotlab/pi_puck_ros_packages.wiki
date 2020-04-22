@@ -1,10 +1,10 @@
 # Power Usage
 
-|                | Current Draw (mA/h) | Battery Life (Mins) |
-| -------------- | ------------------- | ------------------- |
-| Idle           | 403                 | 268                 |
-| ROS Idle       | 432                 | 250                 |
-| ROS rviz       | 547                 | 197                 |
-| ROS OLED       | 432                 | 250                 |
-| ROS Motors 80% | 634                 | 170                 |
+|                | Current Draw (mA)   | Aprox. Battery Life (Mins) |
+| -------------- | ------------------- | -------------------------- |
+| Idle           | 350                 | 300                        |
+| Idle + OLED    | 370                 | 290                        |
+| ROS Idle       | 440                 | 240                        |
+| ROS RVIZ       | 460                 | 230                        |
+| ROS Moving     | 740                 | 140                        |
 
